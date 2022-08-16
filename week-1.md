@@ -9,3 +9,6 @@
 |2022.08.15(월)|[[15686] 치킨 배달](https://www.acmicpc.net/problem/15686)|`구현` `브루트포스` `백트래킹`|
 |2022.08.16(화)|[[16198] 에너지 모으기](https://www.acmicpc.net/problem/16198)|`브루트포스` `백트래킹`|
 |2022.08.16(화)|[[18428] 감시 피하기](https://www.acmicpc.net/problem/18428)|`브루트포스` `백트래킹`|
+|2022.08.17(수)|[[15486] 퇴사 2](https://www.acmicpc.net/problem/15486)|`DP`|
+|2022.08.17(수)|[[2615] 오목](https://www.acmicpc.net/problem/2615)|`구현` `브루트포스`|
+
