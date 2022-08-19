@@ -15,3 +15,5 @@
 |2022.08.18(목)|[[72415] 카드 짝 맞추기](https://school.programmers.co.kr/learn/courses/30/lessons/72415)||프로그래머스|
 |2022.08.19(금)|[[1389] 케빈 베이컨의 6단계 법칙](https://www.acmicpc.net/problem/1389)|`bfs`, `플로이드워셜`|백준|
 |2022.08.19(금)|[[9205] 맥주 마시면서 걸어가기](https://www.acmicpc.net/problem/9205)|`bfs`|백준|
+|2022.08.20(토)|[[17609] 회문](https://www.acmicpc.net/problem/17609)|`구현`, `문자열`, `투포인터`|백준|
+|2022.08.20(토)|[[12904] A와 B](https://www.acmicpc.net/problem/12904)|`구현`, `문자열`, `그리디`|백준|
