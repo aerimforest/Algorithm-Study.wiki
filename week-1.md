@@ -17,5 +17,3 @@
 |2022.08.19(금)|[[9205] 맥주 마시면서 걸어가기](https://www.acmicpc.net/problem/9205)|`bfs`|백준|
 |2022.08.20(토)|[[17609] 회문](https://www.acmicpc.net/problem/17609)|`구현`, `문자열`, `투포인터`|백준|
 |2022.08.20(토)|[[12904] A와 B](https://www.acmicpc.net/problem/12904)|`구현`, `문자열`, `그리디`|백준|
-|2022.08.21(일)|[[9251] LCS](https://www.acmicpc.net/problem/9251)|`문자열`, `DP`|백준|
-|2022.08.21(일)|[[7569] 토마토](https://www.acmicpc.net/problem/7569)|`그래프`, `너비우선탐색`|백준|
