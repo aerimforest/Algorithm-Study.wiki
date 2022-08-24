@@ -11,3 +11,6 @@
 |2022.08.23(화)|[[13164] 행복 유치원](https://www.acmicpc.net/problem/13164)|`구현` `그리디`|백준|
 |2022.08.24(수)|[[3055] 탈출](https://www.acmicpc.net/problem/3055)|`그래프 이론` `그래프 탐색` `bfs`|백준|
 |2022.08.24(수)|[[1062] 가르침](https://www.acmicpc.net/problem/1062)|`브루트포스` `백트래킹`|백준|
+|2022.08.25(목)|[[9252] LCS 2](https://www.acmicpc.net/problem/9252)|`문자열` `DP`|백준|
+|2022.08.25(목)|[[1783] 병든 나이트](https://www.acmicpc.net/problem/1783)|`그리디`|백준|
+
