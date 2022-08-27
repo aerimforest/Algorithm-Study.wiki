@@ -17,3 +17,5 @@
 |2022.08.26(금)|[[20208] 진우의 민트초코 우유](https://www.acmicpc.net/problem/20208)|`브루트포스` `백트래킹`|백준|
 |2022.08.27(토)|[[67257] 수식 최대화](https://school.programmers.co.kr/learn/courses/30/lessons/67257)|`브루트포스` `백트래킹` `문자열`|프로그래머스|
 |2022.08.27(토)|[[42587] 프린터](https://school.programmers.co.kr/learn/courses/30/lessons/42587)|`스택` `큐`|프로그래머스|
+|2022.08.28(일)|[[42583] 다리를 지나는 트럭](https://school.programmers.co.kr/learn/courses/30/lessons/42583)|`스택` `큐`|프로그래머스|
+|2022.08.28(일)|[[12978] 배달](https://school.programmers.co.kr/learn/courses/30/lessons/12978)|`Dijkstra`|프로그래머스|
