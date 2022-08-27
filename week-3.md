@@ -13,7 +13,7 @@
 |2022.08.24(수)|[[1062] 가르침](https://www.acmicpc.net/problem/1062)|`브루트포스` `백트래킹`|백준|
 |2022.08.25(목)|[[9252] LCS 2](https://www.acmicpc.net/problem/9252)|`문자열` `DP`|백준|
 |2022.08.25(목)|[[1783] 병든 나이트](https://www.acmicpc.net/problem/1783)|`그리디`|백준|
-|2022.08.26(목)|[[5547] 일루미네이션](https://www.acmicpc.net/problem/5547)|`그래프 이론` `BFS` `DFS`|백준|
-|2022.08.26(목)|[[20208] 진우의 민트초코 우유](https://www.acmicpc.net/problem/20208)|`브루트포스` `백트래킹`|백준|
-|2022.08.27(금)|[[67257] 수식 최대화](https://school.programmers.co.kr/learn/courses/30/lessons/67257)|`브루트포스` `백트래킹` `문자열`|프로그래머스|
-|2022.08.27(금)|[[42587] 프린터](https://school.programmers.co.kr/learn/courses/30/lessons/42587)|`스택` `큐`|프로그래머스|
+|2022.08.26(금)|[[5547] 일루미네이션](https://www.acmicpc.net/problem/5547)|`그래프 이론` `BFS` `DFS`|백준|
+|2022.08.26(금)|[[20208] 진우의 민트초코 우유](https://www.acmicpc.net/problem/20208)|`브루트포스` `백트래킹`|백준|
+|2022.08.27(토)|[[67257] 수식 최대화](https://school.programmers.co.kr/learn/courses/30/lessons/67257)|`브루트포스` `백트래킹` `문자열`|프로그래머스|
+|2022.08.27(토)|[[42587] 프린터](https://school.programmers.co.kr/learn/courses/30/lessons/42587)|`스택` `큐`|프로그래머스|
