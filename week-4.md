@@ -9,3 +9,5 @@
 |2022.08.29(월)|[[16235] 나무 재테크](https://www.acmicpc.net/problem/16235)|`구현` `자료 구조` `시뮬레이션`|백준|
 |2022.08.30(화)|[[2293] 동전 1](https://www.acmicpc.net/problem/2293)|`DP`|백준|
 |2022.08.30(화)|[[10844] 쉬운 계단 수](https://www.acmicpc.net/problem/10844)|`DP`|백준|
+|2022.08.31(수)|[[1931] 회의실 배정](https://www.acmicpc.net/problem/1931)|`그리디`|백준|
+|2022.08.31(수)|[[2343] 기타 레슨](https://www.acmicpc.net/problem/2343)|`이분탐색`|백준|
