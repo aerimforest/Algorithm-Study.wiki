@@ -11,3 +11,5 @@
 |2022.08.30(화)|[[10844] 쉬운 계단 수](https://www.acmicpc.net/problem/10844)|`DP`|백준|
 |2022.08.31(수)|[[1931] 회의실 배정](https://www.acmicpc.net/problem/1931)|`그리디`|백준|
 |2022.08.31(수)|[[2343] 기타 레슨](https://www.acmicpc.net/problem/2343)|`이분탐색`|백준|
+|2022.09.01(목)|[[1927] 최소 힙](https://www.acmicpc.net/problem/1927)|`자료구조`|백준|
+|2022.09.01(목)|[[2075] N번째 큰 수](https://www.acmicpc.net/problem/2075)|`자료구조`|백준|
