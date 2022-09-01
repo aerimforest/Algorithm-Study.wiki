@@ -13,3 +13,5 @@
 |2022.08.31(수)|[[2343] 기타 레슨](https://www.acmicpc.net/problem/2343)|`이분탐색`|백준|
 |2022.09.01(목)|[[1927] 최소 힙](https://www.acmicpc.net/problem/1927)|`자료구조`|백준|
 |2022.09.01(목)|[[2075] N번째 큰 수](https://www.acmicpc.net/problem/2075)|`자료구조`|백준|
+|2022.09.02(금)|[[2467] 용액](https://www.acmicpc.net/problem/2467)|`이분탐색` `투포인터`|백준|
+|2022.09.02(금)|[[9996] 한국이 그리울 땐 서버에 접속하지](https://www.acmicpc.net/problem/9996)|`문자열` `브루트포스`|백준|
