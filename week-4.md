@@ -19,3 +19,5 @@
 |2022.09.03(토)|[[17822] 원판 돌리기](https://www.acmicpc.net/problem/17822)|`구현` `시뮬레이션`|백준|
 |2022.09.04(일)|[[11052] 카드](https://www.acmicpc.net/problem/11052)|`DP`|백준|
 |2022.09.04(일)|[[10026] 적록색약](https://www.acmicpc.net/problem/10026)|`그래프이론` `BFS` `DFS`|백준|
+|2022.09.05(월)|[[92334] 신고 결과 받기](https://school.programmers.co.kr/learn/courses/30/lessons/92334)||프로그래머스|
+|2022.09.05(월)|[[72411] 메뉴 리뉴얼](https://school.programmers.co.kr/learn/courses/30/lessons/72411)||프로그래머스|
