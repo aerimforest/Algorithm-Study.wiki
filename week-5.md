@@ -9,3 +9,5 @@
 |2022.09.05(월)|[[9935] 문자열 폭발](https://www.acmicpc.net/problem/9935)|`자료구조` `문자열` `스택`|백준|
 |2022.09.06(화)|[[21919] 소수 최소공배수](https://www.acmicpc.net/problem/21919)|`수학`|백준|
 |2022.09.06(화)|[[1967] 트리의 지름](https://www.acmicpc.net/problem/1967)|`트리`|백준|
+|2022.09.07(수)|[[92343] 양과 늑대](https://school.programmers.co.kr/learn/courses/30/lessons/92343)||프로그래머스|
+|2022.09.07(수)|[[77885] 2개 이하로 다른 비트](https://school.programmers.co.kr/learn/courses/30/lessons/77885)||프로그래머스|
