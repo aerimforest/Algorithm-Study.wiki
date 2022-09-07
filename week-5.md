@@ -11,3 +11,5 @@
 |2022.09.06(화)|[[1967] 트리의 지름](https://www.acmicpc.net/problem/1967)|`트리`|백준|
 |2022.09.07(수)|[[92343] 양과 늑대](https://school.programmers.co.kr/learn/courses/30/lessons/92343)||프로그래머스|
 |2022.09.07(수)|[[77885] 2개 이하로 다른 비트](https://school.programmers.co.kr/learn/courses/30/lessons/77885)||프로그래머스|
+|2022.09.08(목)|[[20055] 컨베이어 벨트 위의 로봇](https://www.acmicpc.net/problem/20055)|`구현` `시뮬레이션`|백준|
+|2022.09.08(목)|[[9205] 맥주 마시면서 걸어가기](https://www.acmicpc.net/problem/9205)|`그래프이론` `그래프탐색` `BFS`|백준|
