@@ -13,3 +13,5 @@
 |2022.09.07(수)|[[77885] 2개 이하로 다른 비트](https://school.programmers.co.kr/learn/courses/30/lessons/77885)||프로그래머스|
 |2022.09.08(목)|[[20055] 컨베이어 벨트 위의 로봇](https://www.acmicpc.net/problem/20055)|`구현` `시뮬레이션`|백준|
 |2022.09.08(목)|[[9205] 맥주 마시면서 걸어가기](https://www.acmicpc.net/problem/9205)|`그래프이론` `그래프탐색` `BFS`|백준|
+|2022.09.09(금)|[[1713] 후보 추천하기](https://www.acmicpc.net/problem/1713)|`구현` `시뮬레이션`|백준|
+|2022.09.09(금)|[[1759] 후보 추천하기](https://www.acmicpc.net/problem/1759)|`조합론` `백트래킹`|백준|
