@@ -8,4 +8,4 @@
 |2022.09.12(월)|[[9465] 스티커](https://www.acmicpc.net/problem/9465)|`DP`|백준|
 |2022.09.12(월)|[[1916] 최소비용 구하기](https://www.acmicpc.net/problem/1916)|`그래프 이론` `데이크스트라`|백준|
 |2022.09.13(화)|[[42885] 구명보트](https://school.programmers.co.kr/learn/courses/30/lessons/42885)|`Greedy`|프로그래머스|
-|2022.09.13(화)|[[12913] 땅따먹기](https://school.programmers.co.kr/learn/courses/30/lessons/12913)|`DP`|프로그래머스|
+|2022.09.13(화)|[[12913] 땅따먹기](https://school.programmers.co.kr/learn/courses/30/lessons/12913)||프로그래머스|
