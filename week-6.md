@@ -13,3 +13,5 @@
 |2022.09.14(수)|[[21921] 블로그](https://www.acmicpc.net/problem/21921)|`투 포인터`|백준|
 |2022.09.15(목)|[[3190] 뱀](https://www.acmicpc.net/problem/3190)|`구현`|백준|
 |2022.09.15(목)|[[2529] 부등호](https://www.acmicpc.net/problem/2529)|`백트래킹`|백준|
+|2022.09.16(금)|[[2156] 포도주 시식](https://www.acmicpc.net/problem/2156)|`다이나믹 프로그래민`|백준|
+|2022.09.16(금)|[[12886] 돌 그룹](https://www.acmicpc.net/problem/12886)|`그래프 이론` `그래프 탐색` `BFS`|백준|
