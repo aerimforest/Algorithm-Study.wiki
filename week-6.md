@@ -16,4 +16,4 @@
 |2022.09.16(금)|[[2156] 포도주 시식](https://www.acmicpc.net/problem/2156)|`다이나믹 프로그래민`|백준|
 |2022.09.16(금)|[[12886] 돌 그룹](https://www.acmicpc.net/problem/12886)|`그래프 이론` `그래프 탐색` `BFS`|백준|
 |2022.09.17(토)|[[2042] 구간 합 구하기](https://www.acmicpc.net/problem/2042)||백준| 
-|2022.09.17(토)|[[1927] 최소 힙](https://www.acmicpc.net/problem/2156)||백준| 
+|2022.09.17(토)|[[1927] 최소 힙](https://www.acmicpc.net/problem/1927)||백준| 
