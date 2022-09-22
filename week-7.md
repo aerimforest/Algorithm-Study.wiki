@@ -13,3 +13,5 @@
 |2022.09.20(화)|[[1456] 카드 정렬하기](https://www.acmicpc.net/problem/1715)|`자료구조` `그리디 알고리즘` `우선순위 큐`|백준|
 |2022.09.21(수)|[[72411] 메뉴 리뉴얼](https://school.programmers.co.kr/learn/courses/30/lessons/72411)||프로그래머스|
 |2022.09.21(수)|[[72412] 순위 검색](https://school.programmers.co.kr/learn/courses/30/lessons/72412)||프로그래머스|
+|2022.09.22(목)|[[81302] 거리두기 확인하기](https://school.programmers.co.kr/learn/courses/30/lessons/81302)||프로그래머스|
+|2022.09.22(목)|[[60059] 자물쇠와 열쇠](https://school.programmers.co.kr/learn/courses/30/lessons/60059)||프로그래머스|
