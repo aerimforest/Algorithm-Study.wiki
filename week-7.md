@@ -17,3 +17,5 @@
 |2022.09.23(금)|[[60059] 자물쇠와 열쇠](https://school.programmers.co.kr/learn/courses/30/lessons/60059)||프로그래머스|
 |2022.09.24(토)|[[1182] 부분수열의 합](https://www.acmicpc.net/problem/1182)|`브루트포스` `백트래킹`|백준|
 |2022.09.24(토)|[[10971] 외판원 순회 2](https://www.acmicpc.net/problem/10971)|`브루트포스` `백트래킹`|백준|
+|2022.09.25(일)|[[2805] 나무 자르기](https://www.acmicpc.net/problem/2805)||백준|
+|2022.09.25(일)|[[1202] 보석도둑](https://www.acmicpc.net/problem/1202)||백준|
