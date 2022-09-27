@@ -30,7 +30,7 @@
 |9/11(일)|9/12(월)|9/13(화)|9/14(수)|9/15(목)|9/16(금)|9/17(토)|
 |`수빈`|`채은`|`주연`|`수연`|`수아`|`성용`|`예림`|
 |9/18(일)|9/19(월)|9/20(화)|9/21(수)|9/22(목)|9/23(금)|9/24(토)|
-|`현영`|`수빈`|`채은`|`예림`|`수연`|`예림`|`성용`|
+|`현영`|`수빈`|`채은`|`예림`|`수연`|`수아`|`성용`|
 |9/25(일)|9/26(월)|9/27(화)|9/28(수)|9/29(목)|9/30(금)|
 |`예림`|`현영`|`수빈`|`채은`|`예림`|`수연`|
 
@@ -39,7 +39,8 @@
 ### 👥&nbsp;&nbsp;Member
 |이름|Solved.ac|이름|Solved.ac|
 |--|--|--|--|
-|[김예림](https://github.com/aerimforest)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=yerim5287)](https://solved.ac/yerim5287)|[조수연](https://github.com/soo5717)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=soo5717)](https://solved.ac/soo5717)|  
-|[이주연](https://github.com/juyonLee00)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=lindsay0129)](https://solved.ac/lindsay0129)|[문수빈](https://github.com/subinmun1997)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=subeloper)](https://solved.ac/subeloper)|  
+|[김예림](https://github.com/aerimforest)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=yerim5287)](https://solved.ac/yerim5287)|[고주희](https://github.com/ko509)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=budludl)](https://solved.ac/budludl)|  
+|[이지유](https://github.com/jiyoulee)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=earth)](https://solved.ac/earth)|[문수빈](https://github.com/subinmun1997)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=subeloper)](https://solved.ac/subeloper)|  
 |[서현영](https://github.com/magnolia5)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=magnolia5)](https://solved.ac/magnolia5)|[강수아](https://github.com/rkdtndk99)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=christinek99)](https://solved.ac/christinek99)|
-|[김성용](https://github.com/soeng-dev)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=tjddyd1565)](https://solved.ac/tjddyd1565)|[백채은](https://github.com/ABChaeeun)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=ceunnii)](https://solved.ac/ceunnii)
+|[김성용](https://github.com/soeng-dev)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=tjddyd1565)](https://solved.ac/tjddyd1565)|[백채은](https://github.com/ABChaeeun)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=ceunnii)](https://solved.ac/ceunnii)|
+|[이재형](https://github.com/jhl8041)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=jhl8041)](https://solved.ac/jhl8041)|[](https://github.com/깃헙아이디)||
