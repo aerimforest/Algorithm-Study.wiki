@@ -9,3 +9,5 @@
 |2022.09.26(월)|[[1107] 리모컨](https://www.acmicpc.net/problem/1107)|`브루트포스`|백준|
 |2022.09.27(화)|[[19236] 청소년 상어](https://www.acmicpc.net/problem/19236)|`구현` `시뮬레이션` `백트래킹`|백준|
 |2022.09.27(화)|[[19237] 어른 상어](https://www.acmicpc.net/problem/19237)|`구현` `시뮬레이션`|백준|
+|2022.09.28(수)|[[9019] DSLR](https://www.acmicpc.net/problem/9019)|`그래프 이론` `BFS`|백준|
+|2022.09.28(수)|[[1992] 쿼드트리](https://www.acmicpc.net/problem/1992)|`분할정복` `재귀`|백준|
