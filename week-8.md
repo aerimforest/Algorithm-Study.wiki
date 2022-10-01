@@ -17,5 +17,5 @@
 |2022.09.30(금)|[[1743] 음식물 피하기](https://www.acmicpc.net/problem/1743)|`그래프` `bfs` `dfs`|백준|
 |2022.10.01(토)|[[42578] 위장](https://school.programmers.co.kr/learn/courses/30/lessons/42578)|`해시`|프로그래머스|
 |2022.10.01(토)|[[42627] 디스크 컨트롤러](https://school.programmers.co.kr/learn/courses/30/lessons/42627)|`힙`|프로그래머스|
-|2022.10.01(토)|[[13913] 숨바꼭질 4](https://www.acmicpc.net/problem/13913)|`그래프` `bfs`|백준|
-|2022.10.01(토)|[[9095] 1, 2, 3 더하기 ](https://www.acmicpc.net/problem/9095)|`DP`|백준|
+|2022.10.02(일)|[[13913] 숨바꼭질 4](https://www.acmicpc.net/problem/13913)|`그래프` `bfs`|백준|
+|2022.10.02(일)|[[9095] 1, 2, 3 더하기 ](https://www.acmicpc.net/problem/9095)|`DP`|백준|
