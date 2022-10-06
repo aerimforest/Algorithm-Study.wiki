@@ -13,3 +13,5 @@
 |2022.10.05(수)|[[20056] 마법사 상어와 파이어볼](https://www.acmicpc.net/problem/20056)|`구현` `시뮬레이션`|백준|
 |2022.10.06(목)|[[2110] 공유기 설치](https://www.acmicpc.net/problem/2110)|`이분 탐색`|백준|
 |2022.10.06(목)|[[2512] 예산](https://www.acmicpc.net/problem/2512)|`이분 탐색`|백준|
+|2022.10.07(금)|[[2473] 세 용액](https://www.acmicpc.net/problem/2512)|`이분 탐색`|백준|
+|2022.10.07(금)|[[5904] Moo 게임](https://www.acmicpc.net/problem/2512)|`분할정복`|백준|
