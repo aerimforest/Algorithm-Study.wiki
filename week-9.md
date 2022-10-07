@@ -15,3 +15,5 @@
 |2022.10.06(목)|[[2512] 예산](https://www.acmicpc.net/problem/2512)|`이분 탐색`|백준|
 |2022.10.07(금)|[[2473] 세 용액](https://www.acmicpc.net/problem/2512)|`이분 탐색`|백준|
 |2022.10.07(금)|[[5904] Moo 게임](https://www.acmicpc.net/problem/2512)|`분할정복`|백준|
+|2022.10.08(토)|[[14890] 경사로](https://www.acmicpc.net/problem/14890)|`구현`|백준|
+|2022.10.08(토)|[[14891] 톱니바퀴](https://www.acmicpc.net/problem/14891)|`구현`|백준|
