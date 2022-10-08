@@ -17,3 +17,5 @@
 |2022.10.07(금)|[[5904] Moo 게임](https://www.acmicpc.net/problem/2512)|`분할정복`|백준|
 |2022.10.08(토)|[[14890] 경사로](https://www.acmicpc.net/problem/14890)|`구현`|백준|
 |2022.10.08(토)|[[14891] 톱니바퀴](https://www.acmicpc.net/problem/14891)|`구현`|백준|
+|2022.10.09(일)|[[16432] 떡장수와 호랑이](https://www.acmicpc.net/problem/16432)|`그래프 탐색` `다이나믹 프로그래밍`|백준|
+|2022.10.09(일)|[[2234] 성곽](https://www.acmicpc.net/problem/2234)|`그래프 탐색` `비트마스킹`|백준|
