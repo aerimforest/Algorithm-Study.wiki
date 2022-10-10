@@ -9,3 +9,5 @@
 |2022.10.10(월)|[[2437] 저울 ](https://www.acmicpc.net/problem/2437)|`그리디` `정렬`|백준|
 |2022.10.11(월)|[[17837] 새로운 게임 2 ](https://www.acmicpc.net/problem/17837)|`구현` `시뮬레이션`|백준|
 |2022.10.11(월)|[[16637] 괄호 추가하기 ](https://www.acmicpc.net/problem/16637)|`브루트포스` |백준|
+|2022.10.12(화)|[[1916] 최소비용 구하기 ](https://www.acmicpc.net/problem/1916)|`그래프이론` |백준|
+|2022.10.12(화)|[[1976] 여행가자 ](https://www.acmicpc.net/problem/1976)|`그래프이론` |백준|
