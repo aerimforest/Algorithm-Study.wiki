@@ -11,3 +11,5 @@
 |2022.10.11(화)|[[16637] 괄호 추가하기 ](https://www.acmicpc.net/problem/16637)|`브루트포스` |백준|
 |2022.10.12(수)|[[1916] 최소비용 구하기 ](https://www.acmicpc.net/problem/1916)|`그래프이론`|백준|
 |2022.10.12(수)|[[1976] 여행 가자](https://www.acmicpc.net/problem/1976)|`그래프이론` |백준|
+|2022.10.13(목)|[[1446] 지름길](https://www.acmicpc.net/problem/1446)|`dp` `다익스트라`|백준|
+|2022.10.13(목)|[[2531] 회전 초밥](https://www.acmicpc.net/problem/2531)|`브루트포스` `투포인터`|백준|
