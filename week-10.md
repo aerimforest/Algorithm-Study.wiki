@@ -15,3 +15,5 @@
 |2022.10.13(목)|[[2531] 회전 초밥](https://www.acmicpc.net/problem/2531)|`브루트포스` `투포인터`|백준|
 |2022.10.14(금)|[[20057] 마법사 상어와 토네이도](https://www.acmicpc.net/problem/20057)|`구현` `시뮬레이션`|백준|
 |2022.10.14(금)|[[20058] 마법사 상어와 파이어스톰](https://www.acmicpc.net/problem/20058)|`구현` `그래프 이론`|백준|
+|2022.10.15(토)|[[12981] 영어 끝말잇기](https://school.programmers.co.kr/learn/courses/30/lessons/12981)|`문자열`|프로그래머스|
+|2022.10.15(토)|[[42885] 구명보트](https://school.programmers.co.kr/learn/courses/30/lessons/42885)|`그리디`|프로그래머스|
