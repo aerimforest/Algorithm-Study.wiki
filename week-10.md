@@ -17,5 +17,5 @@
 |2022.10.14(금)|[[20058] 마법사 상어와 파이어스톰](https://www.acmicpc.net/problem/20058)|`구현` `그래프 이론`|백준|
 |2022.10.15(토)|[[12981] 영어 끝말잇기](https://school.programmers.co.kr/learn/courses/30/lessons/12981)|`문자열`|프로그래머스|
 |2022.10.15(토)|[[42885] 구명보트](https://school.programmers.co.kr/learn/courses/30/lessons/42885)|`그리디`|프로그래머스|
-|2022.10.16(일)|[[1595] 북쪽나라의 도로](https://www.acmicpc.net/problem/20058)|`dfs`|백준|
+|2022.10.16(일)|[[1595] 북쪽나라의 도로](https://www.acmicpc.net/problem/1595)|`dfs`|백준|
 |2022.10.16(일)|[[5052] 전화번호 목록](https://www.acmicpc.net/problem/5052)|`트라이`|백준|
