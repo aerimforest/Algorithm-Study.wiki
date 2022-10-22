@@ -15,3 +15,5 @@
 |2022.10.20(목)|[[1052] 물병](https://www.acmicpc.net/problem/1052)|`그리디` `비트마스킹`|백준|
 |2022.10.21(금)|[[2212] 센서](https://www.acmicpc.net/problem/2212)|`정렬`|백준|
 |2022.10.21(금)|[[1197] 최소 스패닝 트리](https://www.acmicpc.net/problem/1197)|`최소 스패닝 트리`|백준|
+|2022.10.22(토)|[[12919] A와 B 2](https://www.acmicpc.net/problem/12919)|`문자열` `브루트포스`|백준|
+|2022.10.22(토)|[[20922] 겹치는 건 싫어](https://www.acmicpc.net/problem/20922)|`투 포안터`|백준|
