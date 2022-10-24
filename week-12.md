@@ -7,5 +7,5 @@
 |--|--|--|--|
 |2022.10.24(월)|[[9079] 동전 게임](https://www.acmicpc.net/problem/9079)|`브루트포스` `비트마스킹`|백준|
 |2022.10.24(월)|[[2212] 센서](https://www.acmicpc.net/problem/2212)|`그리디` `정렬`|백준|
-|2022.10.25(화)|[[2725] 센서](https://www.acmicpc.net/problem/2725)|`수학`|백준|
-|2022.10.25(화)|[[16953] 센서](https://www.acmicpc.net/problem/16953)|`그리디` `bfs`|백준|
+|2022.10.25(화)|[[2725] 보이는 점의 개수](https://www.acmicpc.net/problem/2725)|`수학`|백준|
+|2022.10.25(화)|[[16953] A → B](https://www.acmicpc.net/problem/16953)|`그리디` `bfs`|백준|
