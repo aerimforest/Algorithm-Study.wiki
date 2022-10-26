@@ -9,3 +9,5 @@
 |2022.10.24(월)|[[2212] 센서](https://www.acmicpc.net/problem/2212)|`그리디` `정렬`|백준|
 |2022.10.25(화)|[[2302] 극장좌석](https://www.acmicpc.net/problem/2302)|`다이나믹 프로그래밍`|백준|
 |2022.10.25(화)|[[1261] 알고스팟](https://www.acmicpc.net/problem/1261)|`그래프 이론`|백준|
+|2022.10.26(수)|[[2206] 벽 부수고 이동하기](https://www.acmicpc.net/problem/2206)|`너비 우선 탐색`|백준|
+|2022.10.26(수)|[[1937] 욕심쟁이 판다](https://www.acmicpc.net/problem/1937)|`깊이 우선 탐색`|백준|
