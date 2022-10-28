@@ -13,5 +13,5 @@
 |2022.10.26(수)|[[1937] 욕심쟁이 판다](https://www.acmicpc.net/problem/1937)|`깊이 우선 탐색`|백준|
 |2022.10.27(목)|[[2632] 피자판매](https://www.acmicpc.net/problem/2632)|`이분 탐색` `누적 합`|백준|
 |2022.10.27(목)|[[16967] 배열 복원하기](https://www.acmicpc.net/problem/16967)|`구현`|백준|
-|2022.10.28(금)|[[12980] 점프와 순간 이동](https://school.programmers.co.kr/learn/courses/30/lessons/12980)||프로그래머스|
-|2022.10.28(금)|[[12973] 짝지어 제거하기](https://school.programmers.co.kr/learn/courses/30/lessons/12973)||프로그래머스|
+|2022.10.28(금)|[[12980] 점프와 순간 이동](https://school.programmers.co.kr/learn/courses/30/lessons/12980)|`구현`|프로그래머스|
+|2022.10.28(금)|[[12973] 짝지어 제거하기](https://school.programmers.co.kr/learn/courses/30/lessons/12973)|`문자열` `스택`|프로그래머스|
