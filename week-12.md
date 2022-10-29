@@ -15,3 +15,5 @@
 |2022.10.27(목)|[[16967] 배열 복원하기](https://www.acmicpc.net/problem/16967)|`구현`|백준|
 |2022.10.28(금)|[[12980] 점프와 순간 이동](https://school.programmers.co.kr/learn/courses/30/lessons/12980)|`구현`|프로그래머스|
 |2022.10.28(금)|[[12973] 짝지어 제거하기](https://school.programmers.co.kr/learn/courses/30/lessons/12973)|`문자열` `스택`|프로그래머스|
+|2022.10.29(토)|[[4195] 친구 네트워크](https://www.acmicpc.net/problem/4195)|`해시` `자료구조`|백준|
+|2022.10.29(토)|[[1092] 배](https://www.acmicpc.net/problem/1092)|`구현` `그리디`|백준|
