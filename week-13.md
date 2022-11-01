@@ -9,3 +9,5 @@
 |2022.10.31(월)|[[17136] 색종이 붙이기](https://www.acmicpc.net/problem/17136)|`브루트포스 알고리즘` `백트래킹`|백준|
 |2022.11.01(화)|[[1967] 트리의 지름](https://www.acmicpc.net/problem/1967)|`그래프 이론`|백준|
 |2022.11.01(화)|[[2022] 사다리](https://www.acmicpc.net/problem/2022)|`이분 탐색`|백준|
+|2022.11.02(수)|[[10025] 게으른 백곰](https://www.acmicpc.net/problem/10025)|`투 포인터`|백준|
+|2022.11.02(수)|[[1890] 점프](https://www.acmicpc.net/problem/1890)|`dp`|백준|
