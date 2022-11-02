@@ -11,3 +11,5 @@
 |2022.11.01(화)|[[2022] 사다리](https://www.acmicpc.net/problem/2022)|`이분 탐색`|백준|
 |2022.11.02(수)|[[10025] 게으른 백곰](https://www.acmicpc.net/problem/10025)|`투 포인터`|백준|
 |2022.11.02(수)|[[1890] 점프](https://www.acmicpc.net/problem/1890)|`dp`|백준|
+|2022.11.03(목)|[[1700] 멀티탭 스케쥴링](https://www.acmicpc.net/problem/1700)|`그리디 알고리즘`|백준|
+|2022.11.03(목)|[[2166] 다각형의 면적](https://www.acmicpc.net/problem/2166)|`기하학` `다각형의 넓이`|백준|
