@@ -15,5 +15,5 @@
 |2022.11.03(목)|[[2166] 다각형의 면적](https://www.acmicpc.net/problem/2166)|`기하학` `다각형의 넓이`|백준|
 |2022.11.04(금)|[[1261] 알고스팟](https://www.acmicpc.net/problem/1261)|`그래프이론`|백준|
 |2022.11.04(금)|[[16928] 뱀과 사다리게임](https://www.acmicpc.net/problem/16928)|`너비우선탐색`|백준|
-|2022.11.05(토)|[[16928] 떡 먹는 호랑이](https://www.acmicpc.net/problem/2502)|`dp` `브루트포스`|백준|
+|2022.11.05(토)|[[2502] 떡 먹는 호랑이](https://www.acmicpc.net/problem/2502)|`dp` `브루트포스`|백준|
 |2022.11.05(토)|[[2116] 주사위 쌓기](https://www.acmicpc.net/problem/2116)|`브루트포스`|백준|
