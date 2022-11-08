@@ -9,3 +9,5 @@
 |2022.11.07(월)|[[11501] 주식](https://www.acmicpc.net/problem/11501)|`그리디`|백준|
 |2022.11.08(화)|[[1484] 다이어트](https://www.acmicpc.net/problem/1484)|`투포인터`|백준|
 |2022.11.08(화)|[[17140] 이차원 배열과 연산](https://www.acmicpc.net/problem/17140)|`정렬`|백준|
+|2022.11.09(수)|[[1717] 집합의 표현](https://www.acmicpc.net/problem/1717)|`자료구조`|백준|
+|2022.11.09(수)|[[1774] 외계신과의 교감](https://www.acmicpc.net/problem/1774)|`최소 스패닝 트리`|백준|
