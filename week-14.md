@@ -7,3 +7,5 @@
 |--|--|--|--|
 |2022.11.07(월)|[[13565] 침투](https://www.acmicpc.net/problem/13565)|`그래프` `dfs` `bfs`|백준|
 |2022.11.07(월)|[[11501] 주식](https://www.acmicpc.net/problem/11501)|`그리디`|백준|
+|2022.11.08(화)|[[1484] 다이어트](https://www.acmicpc.net/problem/1484)|`투포인터`|백준|
+|2022.11.08(화)|[[17140] 이차원 배열과 연산](https://www.acmicpc.net/problem/17140)|`정렬`|백준|
