@@ -13,3 +13,5 @@
 |2022.11.09(수)|[[1774] 우주신과의 교감](https://www.acmicpc.net/problem/1774)|`최소 스패닝 트리`|백준|
 |2022.11.10(목)|[[2638] 치즈](https://www.acmicpc.net/problem/2638)|`dfs` `bfs`|백준|
 |2022.11.10(목)|[[16234] 인구 이동](https://www.acmicpc.net/problem/16234)|`구현` `시물레이션`|백준|
+|2022.11.11(금)|[[11066] 파일 합치기](https://www.acmicpc.net/problem/11066)|`다이나믹프로그래밍`|백준|
+|2022.11.11(금)|[[7682] 틱택토](https://www.acmicpc.net/problem/7682)|`구현` `백트래킹`|백준|
