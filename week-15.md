@@ -9,5 +9,5 @@
 |2022.11.14(월)|[[17471] 게리맨더링](https://www.acmicpc.net/problem/17471)|`그래프 이론` `브루트포스 알고리즘` `조합론`|백준|
 |2022.11.15(화)|[[2583] 영역 구하기](https://www.acmicpc.net/problem/2583)|`그래프 이론` `bfs` `dfs`|백준|
 |2022.11.15(화)|[[11403] 경로 찾기](https://www.acmicpc.net/problem/11403)|`그래프 이론` `플로이드 와샬`|백준|
-|2022.11.16(수)|[[1309] 동물원](https://www.acmicpc.net/problem/1309)||백준|
-|2022.11.16(수)|[[11403] 경로 찾기](https://www.acmicpc.net/problem/11403)|`그래프 이론` `플로이드 와샬`|백준|
+|2022.11.16(수)|[[1309] 동물원](https://www.acmicpc.net/problem/1309)|'다이나믹 프로그래밍'|백준|
+|2022.11.16(수)|[[9663] N-Queen](https://www.acmicpc.net/problem/9663)|`브루트포스 알고리즘` `백트래킹`|백준|
