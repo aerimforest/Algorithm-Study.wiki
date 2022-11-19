@@ -17,3 +17,5 @@
 |2022.11.18(금)|[[12865] 평범한 배낭](https://www.acmicpc.net/problem/12865)|`다이나믹 프로그래밍` `배낭문제`|백준|
 |2022.11.19(토)|[[2186] 문자판](https://www.acmicpc.net/problem/2186)|`다이나믹 프로그래밍` `그래프`|백준|
 |2022.11.19(토)|[[10830] 행렬 제곱](https://www.acmicpc.net/problem/10830)|`수학` `분할 정복`|백준|
+|2022.11.20(일)|[[2225] 합분해](https://www.acmicpc.net/problem/2225)|`다이나믹 프로그래밍` `수학`|백준|
+|2022.11.20(일)|[[13023]ABCDE](https://www.acmicpc.net/problem/13023)|`그래프이론``DFS`|백준|
