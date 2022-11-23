@@ -11,3 +11,5 @@
 |2022.11.22(화)|[[1205] 등수 구하기](https://www.acmicpc.net/problem/1205)|`구현`|백준|
 |2022.11.23(수)|[[20438] 출석체크](https://www.acmicpc.net/problem/20438)|`구현`|백준|
 |2022.11.23(수)|[[13702] 이상한 술집](https://www.acmicpc.net/problem/13702)|`이분탐색`|백준|
+|2022.11.24(목)|[[11057] 오르막 수](https://www.acmicpc.net/problem/11057)|`dp`|백준|
+|2022.11.24(목)|[[9519] 졸려](https://www.acmicpc.net/problem/9519)|`구현` `문자열` `시뮬레이션`|백준|
