@@ -17,3 +17,5 @@
 |2022.11.25(금)|[[1022] 소용돌이 예브게 출력하기](https://www.acmicpc.net/problem/1022)|`구현`|백준|
 |2022.11.26(토)|[[13701] 중복 제거](https://www.acmicpc.net/problem/13701)|`비트마스킹`|백준|
 |2022.11.26(토)|[[2064] IP 주소](https://www.acmicpc.net/problem/2064)|`구현` `비트마스킹`|백준|
+|2022.11.27(일)|[[2210] 숫자판 점프](https://www.acmicpc.net/problem/2210)|`그래프` `브루트포스` `dfs`|백준|
+|2022.11.27(일)|[[1174] 줄어드는 수](https://www.acmicpc.net/problem/1174)|`브루트포스` `백트래킹`|백준|
