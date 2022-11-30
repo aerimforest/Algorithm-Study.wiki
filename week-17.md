@@ -11,5 +11,5 @@
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2022.11.29(화)|[[15566] 개구리 1](https://www.acmicpc.net/problem/15566)|`브루트포스` `백트래킹`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2022.11.30(수)|[[1347] 미로 만들기](https://www.acmicpc.net/problem/1347)|`문자열` `시뮬레이션`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.11.30(수)|[[13549] 숨바꼭질 3](https://www.acmicpc.net/problem/13549)|`그래프` `bfs` `다익스트라`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.1(목)|[[2589] 보물섬](https://www.acmicpc.net/problem/2589)|`그래프` `브루트포스`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.1(목)|[[6987] 월드컵](https://www.acmicpc.net/problem/6987)|`브루트포스` `백트래킹`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.01(목)|[[2589] 보물섬](https://www.acmicpc.net/problem/2589)|`그래프` `브루트포스`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.01(목)|[[6987] 월드컵](https://www.acmicpc.net/problem/6987)|`브루트포스` `백트래킹`|백준|
