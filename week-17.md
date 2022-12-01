@@ -13,3 +13,5 @@
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.11.30(수)|[[13549] 숨바꼭질 3](https://www.acmicpc.net/problem/13549)|`그래프` `bfs` `다익스트라`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.01(목)|[[2589] 보물섬](https://www.acmicpc.net/problem/2589)|`그래프` `브루트포스`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.01(목)|[[6987] 월드컵](https://www.acmicpc.net/problem/6987)|`브루트포스` `백트래킹`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.02(금)|[[1707] 이분 그래프](https://www.acmicpc.net/problem/1707)|`이분 그래프` `그래프 탐색`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2022.12.02(목)|[[1167] 트리의 지름](https://www.acmicpc.net/problem/1167)|`깊이 우선 탐`|백준|
