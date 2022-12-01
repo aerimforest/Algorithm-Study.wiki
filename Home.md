@@ -31,7 +31,7 @@
 |[김예림](https://github.com/aerimforest)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=yerim5287)](https://solved.ac/yerim5287)|[양희태](https://github.com/yht0827)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=yht0827)](https://solved.ac/yht0827)|
 |[김동완](https://github.com/holawan)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=asdf134652)](https://solved.ac/asdf134652)|[김성용](https://github.com/soeng-dev)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=tjddyd1565)](https://solved.ac/tjddyd1565)|
 |[서현영](https://github.com/magnolia5)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=magnolia5)](https://solved.ac/magnolia5)|[이현진](https://github.com/ramelHJ)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=ehj1107)](https://solved.ac/ehj1107)|
-|[김주성](https://github.com/Sigmaflo)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=sigmaflo2)](https://solved.ac/sigmaflo2)||
+|[김주성](https://github.com/Sigmaflo)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=sigmaflo2)](https://solved.ac/sigmaflo2)|[이명주](https://github.com/mmmmjjj)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=qorwnsmj)](https://solved.ac/qorwnsmj)|
 
 <br><br>
 
@@ -40,10 +40,10 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |||||`성용`|`주성`|`현진`|
 |12/4(일)|12/5(월)|12/6(화)|12/7(수)|12/8(목)|12/9(금)|12/10(토)|
-|`희태`|`동완`|`예림`|`현영`|`성용`|`주성`|`현진`|
+|`희태`|`명주`|`동완`|`예림`|`현영`|`성용`|`주성`|
 |12/11(일)|12/12(월)|12/13(화)|12/14(수)|12/15(목)|12/16(금)|12/17(토)|
-|`희태`|`동완`|`예림`|`현영`|`성용`|`주성`|`현진`|
+|`현진`|`희태`|`명주`|`동완`|`예림`|`현영`|`성용`|
 |12/18(일)|12/19(월)|12/20(화)|12/21(수)|12/22(목)|12/23(금)|12/24(토)|
-|`희태`|`동완`|`예림`|`현영`|`성용`|`주성`|`현진`|
+|`주성`|`현진`|`희태`|`명주`|`동완`|`예림`|`현영`|
 |12/25(일)|12/26(월)|12/27(화)|12/28(수)|12/29(목)|12/30(금)|12/31(토)|
-|`희태`|`동완`|`예림`|`현영`|`성용`|`주성`|`현진`|
+|`성용`|`주성`|`현진`|`희태`|`명주`|`동완`|`예림`|
