@@ -16,4 +16,4 @@
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.02(금)|[[1707] 이분 그래프](https://www.acmicpc.net/problem/1707)|`이분 그래프` `그래프 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2022.12.02(금)|[[1167] 트리의 지름](https://www.acmicpc.net/problem/1167)|`깊이 우선 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.03(토)|[[1647] 도시 분할 계획](https://www.acmicpc.net/problem/1647)|`최소 스패닝 트리`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2022.12.03()|[[1938] 통나무 옮기기](https://www.acmicpc.net/problem/1938)|`구현`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2022.12.03(토)|[[1938] 통나무 옮기기](https://www.acmicpc.net/problem/1938)|`구현`|백준|
