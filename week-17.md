@@ -17,3 +17,5 @@
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2022.12.02(금)|[[1167] 트리의 지름](https://www.acmicpc.net/problem/1167)|`깊이 우선 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.03(토)|[[1647] 도시 분할 계획](https://www.acmicpc.net/problem/1647)|`최소 스패닝 트리`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2022.12.03(토)|[[1938] 통나무 옮기기](https://www.acmicpc.net/problem/1938)|`구현`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.04(일)|[[1027] 고층 건물](https://www.acmicpc.net/problem/1027)|`브루트포스 알고리즘`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2022.12.04(일)|[[1802] 종이 접기](https://www.acmicpc.net/problem/1802)|`애드 혹` `분할 정복`|백준|
