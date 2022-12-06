@@ -9,3 +9,5 @@
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2022.12.05(월)|[[14676] 영우는 사기꾼?](https://www.acmicpc.net/problem/14676)|`위상 정렬` `구현`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.06(화)|[[3079] 입국심사](https://www.acmicpc.net/problem/3079)|`이분 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2022.12.06(화)|[[15565] 귀여운 라이언](https://www.acmicpc.net/problem/15565)|`투 포인터`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2022.12.07(수)|[[15684] 사다리조작](https://www.acmicpc.net/problem/15684)|`브루트 포스`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2022.12.07(수)|[[13022] 늑대와 올바른 단어](https://www.acmicpc.net/problem/13022)|`문자열`|백준|
