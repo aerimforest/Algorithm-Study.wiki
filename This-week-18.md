@@ -13,3 +13,5 @@
 |<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2022.12.07(수)|[[13022] 늑대와 올바른 단어](https://www.acmicpc.net/problem/13022)|`문자열`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2022.12.08(목)|[[11060] 점프 점프](https://www.acmicpc.net/problem/11060)|`dp` `bfs`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.08(목)|[[1092] 배](https://www.acmicpc.net/problem/1092)|`그리디 알고리즘` `정렬`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2022.12.09(금)|[[8911] 거북이](https://www.acmicpc.net/problem/8911)|`구현` `시뮬레이션`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.09(금)|[[11559] Puyo Puyo](https://www.acmicpc.net/problem/11559)|`구현` `그래프 이론`|백준|
