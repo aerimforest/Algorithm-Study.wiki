@@ -17,3 +17,5 @@
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.09(금)|[[11559] Puyo Puyo](https://www.acmicpc.net/problem/11559)|`구현` `그래프 이론`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2022.12.10(토)|[[14501] 퇴사](https://www.acmicpc.net/problem/14501)|`DP` `브루트포스`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.10(토)|[[1744] 수 묶기](https://www.acmicpc.net/problem/1744)|`그리디 알고리즘` `정렬`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2022.12.11(일)|[[11053] 가장 긴 증가하는 부분 수열](https://www.acmicpc.net/problem/11053)|`DP`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.11(일)|[[17141] 연구소2](https://www.acmicpc.net/problem/1744)|`브루트포스` `bfs`|백준|
