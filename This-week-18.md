@@ -15,3 +15,5 @@
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.08(목)|[[1092] 배](https://www.acmicpc.net/problem/1092)|`그리디 알고리즘` `정렬`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2022.12.09(금)|[[8911] 거북이](https://www.acmicpc.net/problem/8911)|`구현` `시뮬레이션`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.09(금)|[[11559] Puyo Puyo](https://www.acmicpc.net/problem/11559)|`구현` `그래프 이론`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2022.12.10(토)|[[14501] 퇴사](https://www.acmicpc.net/problem/14501)|`DP` `브루트포스`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.10(토)|[[1744] 수 묶기](https://www.acmicpc.net/problem/1744)|`그리디 알고리즘` `정렬`|백준|
