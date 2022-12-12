@@ -1,0 +1,11 @@
+### 📆 2022.12.12 ~ 2022.12.18
+
+***
+
+### ✏️ 알고리즘 문제
+|난이도|날짜|문제|분류|출처|
+|:--:|:--:|--|--|--|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2022.12.11(월)|[[1926] 그림](https://www.acmicpc.net/problem/1926)|`너비 우선 탐색` `깊이 우선 탐색`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.11(월)|[[1339] 단어 수학](https://www.acmicpc.net/problem/1339)|`그리디 알고리즘`|백준|
+|Lv.2|2022.12.12(화)|[[12914] 멀리 뛰기](https://school.programmers.co.kr/learn/courses/30/lessons/12914)||프로그래머스|
+|Lv.3|2022.12.12(화)|[[42579] 베스트앨범](https://school.programmers.co.kr/learn/courses/30/lessons/42579)|`해시`|프로그래머스|
