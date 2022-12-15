@@ -12,4 +12,4 @@
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.14(수)|[[5430] AC](https://www.acmicpc.net/problem/5430)|`구현`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.14(수)|[[14719] 빗물](https://www.acmicpc.net/problem/14719)|`구현`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2022.12.15(목)|[[19535] ㄷㄷㄷㅈ](https://www.acmicpc.net/problem/19535)|`수학` `트리` `조합론`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.15(목)|[[22942] 데이터 체커](https://www.acmicpc.net/problem/22942)|`정렬` `기하학` `스택`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.15(목)|[[22942] 데이터 체커](https://www.acmicpc.net/problem/22942)|`정렬` `기하학` `스택`|백준|
