@@ -17,3 +17,5 @@
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.16(금)|[[2023] 신기한 소수](https://www.acmicpc.net/problem/2023)|`수학` `정수론` `백트래킹`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.17(토)|[[11758] CCW](https://www.acmicpc.net/problem/11758)|`기하학`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2022.12.17(토)|[[1082] 방 번호](https://www.acmicpc.net/problem/1082)|`다이나믹 프로그래밍` `그리디 알고리즘`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2022.12.18(일)|[[22971] 증가하는 부분수열의 개수](https://www.acmicpc.net/problem/22971)|`다이나믹 프로그래밍` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2022.12.18(일)|[[1713] 후보 추천하기](https://www.acmicpc.net/problem/1713)|`구현` |백준|
