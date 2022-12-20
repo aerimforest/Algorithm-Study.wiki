@@ -9,3 +9,5 @@
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.19(월)|[[2665] 미로만들기](https://www.acmicpc.net/problem/2665)|`다익스트라`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2022.12.20(화)|[[10799] 쇠막대기](https://www.acmicpc.net/problem/10799)|`스택`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2022.12.20(화)|[[14442] 벽 부수고 이동하기 2](https://www.acmicpc.net/problem/14442)|`너비 우선 탐색`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2022.12.21(수)|[[1535] 안녕](https://www.acmicpc.net/problem/1535)|`DP` `브루트포스` `배낭문제`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.21(수)|[[10282] 해킹](https://www.acmicpc.net/problem/10282)|`그래프` `다익스트라`|백준|
