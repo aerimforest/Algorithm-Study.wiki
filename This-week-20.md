@@ -13,3 +13,5 @@
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.21(수)|[[10282] 해킹](https://www.acmicpc.net/problem/10282)|`그래프` `다익스트라`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.22(목)|[[16562] 친구비](https://www.acmicpc.net/problem/16562)|`그래프` `분리 집합`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2022.12.22(목)|[[16139] 인간-컴퓨터 상호작용](https://www.acmicpc.net/problem/16139)|`누적합`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2022.12.23(금)|[[1890] 점프](https://www.acmicpc.net/problem/1890)|`DP`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2022.12.23(금)|[[16946] 벽 부수고 이동하기 4](https://www.acmicpc.net/problem/16946)|`그래프` `BFS` `DFS`|백준|
