@@ -13,3 +13,5 @@
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2022.12.28(수)|[[15683] 감시](https://www.acmicpc.net/problem/15683)|`시뮬레이션` `브루트포스 알고리즘`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2022.12.29(목)|[[2002] 추월](https://www.acmicpc.net/problem/2002)|`구현` `문자열`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.29(목)|[[19942] 다이어트](https://www.acmicpc.net/problem/19942)|`브루트포스` `백트래킹`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.30(금)|[[2096] 내려가기](https://www.acmicpc.net/problem/2096)|`DP` `슬라이딩 윈도우`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2022.12.30(금)|[[6588] 골드바흐의 추측](https://www.acmicpc.net/problem/6588)|`수학` `에라토스테네스의 체`|백준|
