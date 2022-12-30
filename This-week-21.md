@@ -15,3 +15,5 @@
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.29(목)|[[19942] 다이어트](https://www.acmicpc.net/problem/19942)|`브루트포스` `백트래킹`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2022.12.30(금)|[[2096] 내려가기](https://www.acmicpc.net/problem/2096)|`DP` `슬라이딩 윈도우`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2022.12.30(금)|[[6588] 골드바흐의 추측](https://www.acmicpc.net/problem/6588)|`수학` `에라토스테네스의 체`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2022.12.31(토)|[[3273] 두 수의 합](https://www.acmicpc.net/problem/3273)|`투포인터`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2022.12.31(토)|[[4386] 별자리 만들기](https://www.acmicpc.net/problem/4386)|`MST`|백준|
